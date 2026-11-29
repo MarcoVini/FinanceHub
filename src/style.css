@@ -106,5 +106,5 @@ body{background:radial-gradient(ellipse at 85% -15%,#1b2530 0,transparent 38%),v
 @media(max-width:600px){.debt-tabs button{flex:1;justify-content:center;padding:9px 8px}}
 .debt-overdue-note{display:block;margin-top:10px;text-align:left;color:var(--muted)}
 
-.dashboard-page .summary-card,.dashboard-page .content-grid>.card{background:linear-gradient(135deg,rgba(245,130,32,.055),rgba(245,130,32,.014) 55%,var(--panel));border-color:#383b3f}
-.dashboard-page .summary-card:hover,.dashboard-page .content-grid>.card:hover{border-color:#51473d}
+
+.card{background:linear-gradient(135deg,rgba(245,130,32,.055),rgba(245,130,32,.014) 55%,var(--panel));border-color:#383b3f}.card:hover{border-color:#51473d}.balance-card{background:linear-gradient(135deg,rgba(245,130,32,.055),rgba(245,130,32,.014) 55%,var(--panel));border-color:rgba(245,130,32,.18)}.debt-detail-total{border-color:rgba(245,130,32,.18);background:linear-gradient(135deg,rgba(245,130,32,.065),rgba(245,130,32,.018) 70%,var(--panel))}
