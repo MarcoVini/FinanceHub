@@ -137,4 +137,32 @@ body{background:radial-gradient(ellipse at 85% -15%,#1b2530 0,transparent 38%),v
 @media(max-width:600px){.dashboard-debt-row{grid-template-columns:30px minmax(0,1fr) 34px minmax(68px,auto);gap:6px}.dashboard-debt-icon{grid-column:1;grid-row:1/3}.dashboard-debt-copy{grid-column:2;grid-row:1}.dashboard-debt-percent{grid-column:3;grid-row:1;font-size:9px}.dashboard-debt-row>strong{grid-column:4;grid-row:1;font-size:10px}.dashboard-debt-progress{grid-column:2/5;grid-row:2}.fixed-distribution{grid-template-columns:108px minmax(0,1fr);gap:9px;min-height:0}.fixed-donut{width:104px}.fixed-donut:after{inset:18%}.fixed-donut strong{font-size:12px}.fixed-legend{gap:8px}.fixed-legend-row{gap:4px 7px;font-size:9px}.debt-summary-details small{font-size:9px;min-height:0}}
 /* Debt payoff summary replaces the historical payment chart */
 .debt-progress-overview .debt-overall-progress{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;min-height:0;align-items:center}.debt-progress-overview .debt-ring-copy{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px}.debt-progress-overview .debt-ring-copy>span{grid-template-columns:10px minmax(0,1fr);padding:13px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.02)}.debt-progress-overview .debt-ring-copy b{font-size:15px}.debt-progress-overview .debt-ring-copy small{grid-column:1/-1}.fixed-distribution-card{height:auto}
-@media(max-width:600px){.debt-progress-overview .debt-overall-progress{grid-template-columns:100px minmax(0,1fr);gap:12px}.debt-progress-overview .debt-ring{width:96px}.debt-progress-overview .debt-ring-copy{grid-template-columns:1fr;gap:7px}.debt-progress-overview .debt-ring-copy>span{padding:9px}.debt-progress-overview .debt-ring-copy b{font-size:13px}.debt-progress-overview .debt-ring-copy small{font-size:9px}}
+@media(max-width:600px){.debt-progress-overview .debt-overall-progress{grid-template-columns:100px minmax(0,1fr);gap:12px}.debt-progress-overview .debt-ring{width:96px}.debt-progress-overview .debt-ring-copy{grid-template-columns:1fr;gap:7px}.debt-progress-overview .debt-ring-copy>span{padding:9px}.debt-progress-overview .debt-ring-copy b{font-size:13px}.debt-progress-overview .debt-ring-copy small{font-size:9px}}:root[data-theme="light"]{color:#202936;background:#f3f5f8;--bg:#f3f5f8;--panel:#ffffff;--panel2:#f7f8fa;--line:#d9dee6;--muted:#697586;--green:#36a269;--green2:#39a873;--red:#d94b59;--orange:#f58220;--purple:#8064d8}
+:root[data-theme="light"] body{background:var(--bg)}
+.app-shell[data-theme="light"]{color:#202936}
+.app-shell[data-theme="light"] .sidebar{background:#fff}
+.app-shell[data-theme="light"] .card,.app-shell[data-theme="light"] .month-switch,.app-shell[data-theme="light"] .modal,.app-shell[data-theme="light"] .month-picker-menu,.app-shell[data-theme="light"] .backup-modal,.app-shell[data-theme="light"] .tour-card{background:var(--panel);border-color:var(--line);color:#202936}
+.app-shell[data-theme="light"] .balance-card{background:linear-gradient(130deg,#fff7ef,#fff 72%);border-color:#f0c69f}
+.app-shell[data-theme="light"] .topbar h1,.app-shell[data-theme="light"] h2,.app-shell[data-theme="light"] h3,.app-shell[data-theme="light"] .card strong,.app-shell[data-theme="light"] .debt-details b,.app-shell[data-theme="light"] .goal-details b,.app-shell[data-theme="light"] .debt-card-footer b,.app-shell[data-theme="light"] .goal-amount-row strong{color:#202936}
+.app-shell[data-theme="light"] .card-label,.app-shell[data-theme="light"] .eyebrow,.app-shell[data-theme="light"] .mini-note,.app-shell[data-theme="light"] .balance-card p,.app-shell[data-theme="light"] .balance-bottom span,.app-shell[data-theme="light"] .section-heading p,.app-shell[data-theme="light"] .settings-section-copy{color:#697586}
+.app-shell[data-theme="light"] .nav-item{color:#596779}
+.app-shell[data-theme="light"] .nav-item:hover,.app-shell[data-theme="light"] .nav-item.active{background:#fff0e3;color:#d96912}
+.app-shell[data-theme="light"] .btn-primary{background:linear-gradient(110deg,#ffae55,#f58220);color:#301806}
+.app-shell[data-theme="light"] .btn-secondary{background:#eef1f5;color:#344154;border-color:#d4dae3}
+.app-shell[data-theme="light"] input,.app-shell[data-theme="light"] select,.app-shell[data-theme="light"] .budget-input-wrap input,.app-shell[data-theme="light"] .modal input,.app-shell[data-theme="light"] .modal select{background:#fff;color:#202936;border-color:#cfd6e0}
+.app-shell[data-theme="light"] .table-row,.app-shell[data-theme="light"] .transaction-row,.app-shell[data-theme="light"] .debt-mini,.app-shell[data-theme="light"] .fixed-cost-row,.app-shell[data-theme="light"] .debt-card-footer,.app-shell[data-theme="light"] .settings-status-row{border-color:var(--line)}
+.app-shell[data-theme="light"] .category-pill,.app-shell[data-theme="light"] .count-badge,.app-shell[data-theme="light"] .period-chip,.app-shell[data-theme="light"] .debt-tabs button span{background:#edf1f5;color:#536174}
+.app-shell[data-theme="light"] .progress{background:#e3e8ef}
+.app-shell[data-theme="light"] .debt-ring:after,.app-shell[data-theme="light"] .fixed-donut:after{background:#fff;border-color:#e3e7ec}
+.app-shell[data-theme="light"] .appearance-swatch{color:#465366}
+.theme-picker{display:grid;gap:7px;margin:10px 0 4px;color:var(--muted);font-size:11px}
+.theme-picker select{width:100%;max-width:320px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:inherit}
+@media(max-width:600px){.theme-picker select{max-width:none}}
+/* Light theme: keep transaction filters legible and donut labels inside the chart */
+.app-shell[data-theme="light"] .transaction-filters select,.app-shell[data-theme="light"] .search-field{background:#fff;color:#263244;border-color:#d2d9e3}
+.app-shell[data-theme="light"] .search-field input{background:transparent;color:#263244}
+.app-shell[data-theme="light"] .search-field input::placeholder{color:#788496}
+.fixed-donut>div{width:80%;max-width:100%;min-width:0;overflow:hidden;line-height:1.2}
+.fixed-donut strong{display:block;max-width:100%;font-size:clamp(10px,1.05vw,14px);line-height:1.2;overflow-wrap:anywhere;word-break:normal}
+.fixed-donut span{line-height:1.25}
+@media(max-width:600px){.fixed-donut>div{width:84%}.fixed-donut strong{font-size:11px}}
