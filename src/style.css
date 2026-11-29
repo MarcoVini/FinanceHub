@@ -77,3 +77,21 @@ body{background:radial-gradient(ellipse at 85% -15%,#3a2415 0,transparent 38%),v
 .salary-setup-banner>.btn-primary{min-height:42px;flex:0 0 auto;background:linear-gradient(110deg,#ffb45a,#ff821d);box-shadow:0 5px 18px rgba(255,129,28,.2)}
 .tour-salary-cta{margin-top:20px;background:linear-gradient(110deg,#ffb45a,#ff821d)}
 @media(max-width:600px){.salary-setup-banner{align-items:flex-start;flex-wrap:wrap}.salary-setup-icon{width:40px;height:40px;flex-basis:40px}.salary-setup-copy{width:calc(100% - 55px);flex:auto}.salary-setup-banner>.btn-primary{width:100%;margin-top:2px}}
+.trend-summary .card{display:flex;flex-direction:column;gap:7px}.trend-summary .card strong{margin:0}.trend-delta{color:var(--muted);font-size:11px}
+.trend-chart-card{padding:22px}.trend-legend{display:flex;gap:20px;margin:0 0 12px 60px;color:#b7c1cd;font-size:12px}.trend-legend span{display:flex;align-items:center;gap:7px}.trend-legend i{width:9px;height:9px;border-radius:50%;display:inline-block}.income-key{background:var(--orange)}.expense-key{background:var(--red)}
+.trend-chart-wrap{width:100%;overflow-x:auto}.trend-chart{display:block;width:100%;min-width:560px;height:auto;overflow:visible}.trend-gridline{stroke:#2b3542;stroke-width:1}.trend-axis-label,.trend-month-label{fill:#929eac;font:11px 'DM Sans',sans-serif}.trend-line{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.income-line{stroke:var(--orange)}.expense-line{stroke:var(--red)}.trend-point{stroke:#171c23;stroke-width:2}.income-point{fill:var(--orange)}.expense-point{fill:var(--red)}.trend-note{margin:10px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
+.trend-table-card h3{margin-bottom:16px}.trend-table{overflow-x:auto}.trend-table-head,.trend-table-row{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:12px;align-items:center;min-width:510px}.trend-table-head{padding:0 0 10px;border-bottom:1px solid var(--line);color:var(--muted);font-size:10px}.trend-table-row{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.trend-table-row:last-child{border-bottom:0}.trend-table-row strong:not(:first-child),.trend-table-head span:not(:first-child){text-align:right}.trend-table-row b{text-transform:capitalize}
+@media(max-width:600px){.trend-chart-card{padding:16px}.trend-legend{margin-left:0}.trend-summary{grid-template-columns:1fr}.trend-summary .card{padding:15px}}
+.month-picker{position:relative;display:flex;align-items:center;gap:8px;padding:2px 4px;color:#e7edf4;text-transform:capitalize;white-space:nowrap;cursor:pointer}
+.month-picker>svg{color:var(--orange);opacity:.8;flex:0 0 auto}
+.month-picker input[type=month]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.month-picker:focus-within{outline:2px solid var(--orange);outline-offset:2px;border-radius:5px}
+.month-picker-wrap{position:relative}
+.month-picker-trigger{display:flex;align-items:center;gap:9px;padding:3px 5px;border:0;background:transparent;color:#e7edf4;font:inherit;text-transform:capitalize;white-space:nowrap}
+.month-picker-trigger svg{color:var(--orange);opacity:.85}
+.month-picker-menu{position:absolute;top:calc(100% + 12px);right:0;z-index:60;display:grid;grid-template-columns:1fr 105px;gap:12px;width:300px;padding:16px;border:1px solid var(--line);border-radius:12px;background:#141c27;box-shadow:0 16px 42px rgba(0,0,0,.45);animation:tourRise .18s ease-out}
+.month-picker-menu label{display:grid;gap:7px;color:var(--muted);font-size:11px}
+.month-picker-menu select{width:100%;min-width:0;padding:9px 10px;border:1px solid #344253;border-radius:8px;background:#0e1620;color:#e7edf4;text-transform:capitalize}
+.month-picker-menu select:focus{outline:2px solid var(--orange);outline-offset:1px}
+.month-switch button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:420px){.month-picker-menu{right:-30px;width:min(290px,calc(100vw - 34px))}.month-picker-trigger{font-size:11px}}
