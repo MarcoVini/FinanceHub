@@ -71,3 +71,9 @@ body{background:radial-gradient(ellipse at 85% -15%,#3a2415 0,transparent 38%),v
 .backup-modal>small{display:block;margin-top:14px;color:var(--muted);font-size:11px}
 .backup-modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:25px}
 @media(max-width:520px){.backup-modal{padding:25px 21px}.backup-modal-actions{flex-direction:column-reverse}.backup-modal-actions button{width:100%}}
+.salary-setup-banner{display:flex;align-items:center;gap:15px;border-color:rgba(255,155,57,.55);background:linear-gradient(110deg,rgba(255,140,37,.17),rgba(22,28,36,.96) 58%);box-shadow:0 8px 28px rgba(255,130,28,.08)}
+.salary-setup-icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:14px;background:rgba(255,157,62,.17);color:#ffad56}
+.salary-setup-copy{flex:1;min-width:0}.salary-setup-copy strong{font-size:14px;color:#fff}.salary-setup-copy p{margin:5px 0 0;color:#c1b4a5;font-size:12px;line-height:1.5}
+.salary-setup-banner>.btn-primary{min-height:42px;flex:0 0 auto;background:linear-gradient(110deg,#ffb45a,#ff821d);box-shadow:0 5px 18px rgba(255,129,28,.2)}
+.tour-salary-cta{margin-top:20px;background:linear-gradient(110deg,#ffb45a,#ff821d)}
+@media(max-width:600px){.salary-setup-banner{align-items:flex-start;flex-wrap:wrap}.salary-setup-icon{width:40px;height:40px;flex-basis:40px}.salary-setup-copy{width:calc(100% - 55px);flex:auto}.salary-setup-banner>.btn-primary{width:100%;margin-top:2px}}
