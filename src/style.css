@@ -62,3 +62,12 @@ body{background:radial-gradient(ellipse at 85% -15%,#3a2415 0,transparent 38%),v
 .settings-info h3,.settings-tour h3{margin:0}.settings-info small{display:block;margin-top:12px;color:var(--muted);font-size:11px}
 .settings-tour{display:flex;align-items:center;justify-content:space-between;gap:16px}
 @media(max-width:650px){.transaction-filters{grid-template-columns:1fr 1fr}.search-field{grid-column:span 2}.backup-reminder,.settings-tour{align-items:flex-start;flex-direction:column}.backup-reminder button,.settings-tour button{width:100%}}
+.backup-modal-backdrop{position:fixed;inset:0;z-index:1300;display:grid;place-items:center;padding:20px;background:rgba(3,6,10,.78);backdrop-filter:blur(9px);animation:tourFadeIn .2s ease-out}
+.backup-modal{position:relative;width:min(100%,470px);padding:30px;border:1px solid rgba(255,181,95,.34);border-radius:22px;background:linear-gradient(155deg,#20252d 0%,#141b24 65%);color:#e7edf4;box-shadow:0 28px 90px rgba(0,0,0,.58);animation:tourRise .28s ease-out}
+.backup-modal-icon{width:48px;height:48px;display:grid;place-items:center;margin-bottom:21px;border-radius:15px;background:rgba(255,181,95,.13);color:var(--orange)}
+.backup-modal-close{position:absolute;top:18px;right:17px}
+.backup-modal h2{max-width:350px;margin:9px 0 10px;font-family:'Space Grotesk';font-size:23px;line-height:1.25}
+.backup-modal>p{margin:0;color:#aeb8c5;font-size:13px;line-height:1.65}
+.backup-modal>small{display:block;margin-top:14px;color:var(--muted);font-size:11px}
+.backup-modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:25px}
+@media(max-width:520px){.backup-modal{padding:25px 21px}.backup-modal-actions{flex-direction:column-reverse}.backup-modal-actions button{width:100%}}
