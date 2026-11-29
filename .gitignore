@@ -4,3 +4,4 @@ dist/
 android/.gradle/
 android/local.properties
 android/**/build/
+.gradle-user/
