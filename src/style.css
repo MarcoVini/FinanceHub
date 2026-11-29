@@ -95,3 +95,9 @@ body{background:radial-gradient(ellipse at 85% -15%,#3a2415 0,transparent 38%),v
 .month-picker-menu select:focus{outline:2px solid var(--orange);outline-offset:1px}
 .month-switch button:disabled{opacity:.35;cursor:not-allowed}
 @media(max-width:420px){.month-picker-menu{right:-30px;width:min(290px,calc(100vw - 34px))}.month-picker-trigger{font-size:11px}}
+.trend-period-card{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;border-color:#3b4655}
+.trend-period-card>div{flex:1 1 240px}.trend-period-card>div strong,.trend-period-card>div small{display:block}.trend-period-card>div strong{font-size:14px}.trend-period-card>div small{margin-top:5px;color:var(--muted);font-size:11px}
+.trend-period-card label{display:grid;gap:7px;min-width:140px;color:var(--muted);font-size:11px}
+.trend-period-card select{min-width:145px;padding:9px 11px;border:1px solid #344253;border-radius:8px;background:#0e1620;color:#e7edf4;text-transform:capitalize}
+.trend-period-card select:focus{outline:2px solid var(--orange);outline-offset:1px}
+@media(max-width:600px){.trend-period-card{align-items:stretch;flex-direction:column}.trend-period-card>div{flex:auto}.trend-period-card label,.trend-period-card select{width:100%}}
