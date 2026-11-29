@@ -166,3 +166,8 @@ body{background:radial-gradient(ellipse at 85% -15%,#1b2530 0,transparent 38%),v
 .fixed-donut strong{display:block;max-width:100%;font-size:clamp(10px,1.05vw,14px);line-height:1.2;overflow-wrap:anywhere;word-break:normal}
 .fixed-donut span{line-height:1.25}
 @media(max-width:600px){.fixed-donut>div{width:84%}.fixed-donut strong{font-size:11px}}
+.dashboard-movement-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.dashboard-movement-actions .btn-primary{white-space:nowrap}
+.tx-icon.planned{color:var(--orange);background:rgba(245,130,32,.13)}
+.category-pill.planned{color:var(--orange)}
+@media(max-width:600px){.dashboard-movement-actions{gap:4px}.dashboard-movement-actions .btn-primary{padding:8px 9px;font-size:10px}.dashboard-movement-actions .text-btn{font-size:10px}}
