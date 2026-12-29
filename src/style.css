@@ -171,3 +171,5 @@ body{background:radial-gradient(ellipse at 85% -15%,#1b2530 0,transparent 38%),v
 .tx-icon.planned{color:var(--orange);background:rgba(245,130,32,.13)}
 .category-pill.planned{color:var(--orange)}
 @media(max-width:600px){.dashboard-movement-actions{gap:4px}.dashboard-movement-actions .btn-primary{padding:8px 9px;font-size:10px}.dashboard-movement-actions .text-btn{font-size:10px}}
+
+.modal .check-row{display:flex;align-items:flex-start;gap:9px;line-height:1.5}.modal .check-row input{width:auto;margin:2px 0 0;flex:0 0 auto}
